@@ -5,7 +5,31 @@
 
 <p align="center"> <img width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif" alt="gif"/><p/>
 
-- 🌱 I’m currently learning **Full Stack Web Development.**
+About Me
+
+Mechanical Engineer interested in Manufacturing and Industrial Processes.
+
+Learning Python for Engineering Applications.
+
+Exploring Data Analytics and Automation.
+
+Interested in combining Mechanical Engineering with Programming.
+
+Technical Interests
+
+Python
+
+JavaScript
+
+Excel & Power BI
+
+CAD/CAM
+
+Manufacturing & Quality Engineering
+
+Current Focus
+
+Building practical projects that connect Mechanical Engineering with Coding and Data Analytics.
 
 - All of my projects are available at [My Portfolio](https://akhi4009.github.io/)
 
